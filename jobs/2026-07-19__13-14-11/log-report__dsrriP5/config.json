@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "."
+    },
+    "trial_name": "log-report__dsrriP5",
+    "trials_dir": "jobs/2026-07-19__13-14-11",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "a94e4c6f-5d30-4237-b460-06ea0d37f70a"
+}
